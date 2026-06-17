@@ -3,12 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <title>شركة الإبداع التقني</title>
+    <!-- ربط ملف الـ CSS الخارجي -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <nav>
-        <a href="#about">من نحن</a> | 
-        <a href="#media">معرض الوسائط</a> | 
+        <a href="#about">من نحن</a>
+        <a href="#media">معرض الوسائط</a>
         <a href="#contact">تواصل معنا</a>
     </nav>
 
@@ -21,9 +23,8 @@
 
     <section id="media">
         <h2>جولة مرئية داخل شركتنا</h2>
-        <img src="office.jpg" alt="مكتب الشركة الرئيسي" width="400">
-        <br><br>
-        <video src="intro.mp4" controls width="400"></video>
+        <img src="office.jpg" alt="مكتب الشركة الرئيسي">
+        <video src="intro.mp4" controls></video>
     </section>
 
     <hr>
@@ -33,20 +34,19 @@
         
         <form>
             <label>الاسم الكامل:</label>
-            <input type="text" placeholder="اكتب اسمك هنا"><br><br>
+            <input type="text" placeholder="اكتب اسمك هنا">
 
             <label>البريد الإلكتروني:</label>
-            <input type="email" placeholder="name@example.com"><br><br>
+            <input type="email" placeholder="name@example.com">
 
             <input type="submit" value="إرسال البيانات">
         </form>
 
         <h3>موقعنا الجغرافي (عبر الإطار iframe):</h3>
-        <iframe src="https://maps.google.com/maps?q=university&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0;" loading="lazy"></iframe>
+        <iframe src="https://maps.google.com/maps?q=university&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="250" loading="lazy"></iframe>
     </section>
 
-    <br>
-    <a href="#">العودة لأعلى الصفحة ↑</a>
+    <a href="#" class="back-to-top">العودة لأعلى الصفحة ↑</a>
 
 </body>
 </html>
