@@ -1,47 +1,91 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <title>Table Example</title>    
-    </head>
-    <body>
-<table border="1" cellpadding="20" cellspacing="0" align="center">
-  <!-- عنوان الجدول العلوي -->
-  <caption><h3>Table Caption</h3></caption>
-  
-  <thead>
-    <tr>
-      <th><h2>Date</h2></th>
-      <th><h2>Name</h2></th>
-      <th><h2>Points</h2></th>
-    </tr>
-  </thead>
-  
-  <tbody>
-    <!-- الصف الأول: يحتوي على كلمة Month المدمجة رأسيًا لـ 4 صفوف -->
-    <tr>
-      <td rowspan="4" align="center"><h3>Month</h3></td>
-      <td><h3>Osama Mohamed</h3></td>
-      <td align="center"><h3>100</h3></td>
-    </tr>
-    
-    <!-- الصف الثاني: تم حذف الخلية الأولى لأن خلية Month حجزت مكانها -->
-    <tr>
-      <td><h3>Sayed Mohamed</h3></td>
-      <td align="center"><h3>100</h3></td>
-    </tr>
-    
-    <!-- الصف الثالث -->
-    <tr>
-      <td><h3>Ahmed Mohamed</h3></td>
-      <td align="center"><h3>100</h3></td>
-    </tr>
-    
-    <!-- الصف الرابع -->
-    <tr>
-      <td><h3>Eman Mohamed</h3></td>
-      <td align="center"><h3>100</h3></td>
-    </tr>
-  </tbody>
-</table>
-    </body>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحة متكاملة بالعناصر الدلالية</title>
+  <link rel="stylesheet" href="master.css">
+</head>
+<body>
+
+  <!-- 1. الـ Header يحتوي على العنوان والروابط الخمسة -->
+  <header>
+    <h1>موقعنا التعليمي المحترف</h1>
+    <ul>
+      <li><a href="#">الرئيسية</a></li>
+      <li><a href="#">من نحن</a></li>
+      <li><a href="#">خدماتنا</a></li>
+      <li><a href="#">أعمالنا</a></li>
+      <li><a href="#">اتصل بنا</a></li>
+    </ul>
+  </header>
+
+  <!-- 2. شريط التنقل (Navigation Bar) يحتوي على 6 روابط على الأقل -->
+  <nav>
+    <ul>
+      <li><a href="#">تطوير الويب</a></li>
+      <li><a href="#">تصميم واجهات المستخدم</a></li>
+      <li><a href="#">برمجة تطبيقات الأندرويد</a></li>
+      <li><a href="#">الذكاء الاصطناعي</a></li>
+      <li><a href="#">الأمن السيبراني</a></li>
+      <li><a href="#">قواعد البيانات</a></li>
+    </ul>
+  </nav>
+
+  <!-- الحاوية المرنة لجمع المحتوى والـ Sidebar بجانب بعضهما -->
+  <div class="flex-container">
+
+    <!-- 3. عنصر محتوى الصفحة الرئيسي -->
+    <main>
+      
+      <!-- المقال الأول -->
+      <article>
+        <h2>المقال الأول: مدخل إلى لغة HTML5</h2>
+        <p>تعتبر لغة HTML5 هي الحجر الأساس لبناء أي موقع إلكتروني على شبكة الإنترنت، حيث قدمت العديد من العناصر الدلالية الجديدة التي تسهل على محركات البحث فهم بنية الصفحة.</p>
+        <img src="https://placehold.co" alt="صورة مقال HTML5">
+        <a href="#">إقرأ المزيد</a>
+      </article>
+
+      <hr> <!-- خط عرضي فاصل -->
+
+      <!-- المقال الثاني -->
+      <article>
+        <h2>المقال الثاني: قوة التنسيق باستخدام CSS3</h2>
+        <p>تتيح لك تقنيات CSS3 الحديثة التحكم الكامل في مظهر موقعك، وتجعل تنسيق العناصر وتوزيعها في شاشات العرض المختلفة أمراً غاية في السهولة والمرونة.</p>
+        <img src="https://placehold.co" alt="صورة مقال CSS3">
+        <a href="#">إقرأ المزيد</a>
+      </article>
+
+      <hr> <!-- خط عرضي فاصل -->
+
+      <!-- المقال الثالث -->
+      <article>
+        <h2>المقال الثالث: إدخال الحيوية عبر JavaScript</h2>
+        <p>لإضافة التفاعل والحيوية في صفحات الويب، لا بد من إتقان لغة الجافا سكريبت التي تمكنك من إنشاء عناصر ديناميكية وتطبيقات ويب متكاملة ومعقدة.</p>
+        <img src="https://placehold.co" alt="صورة مقال JavaScript">
+        <a href="#">إقرأ المزيد</a>
+      </article>
+
+    </main>
+
+    <!-- 4. عنصر الـ Sidebar (الشريط الجانبي) -->
+    <aside>
+      <h3>Categories</h3>
+      <ul>
+        <li>برمجة المواقع</li>
+        <li>العمل الحر</li>
+        <li>التسويق الرقمي</li>
+        <li>تصميم الجرافيك</li>
+        <li>الحوسبة السحابية</li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <!-- 5. تذييل الصفحة (Footer) مع استخدام الـ Entity السليمة لرمز الـ Copyright -->
+  <footer>
+    <p>Copyright 2021 &copy;</p>
+  </footer>
+
+</body>
 </html>
