@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Assignment</title>
+  <link rel="stylesheet" href="master.css">
+</head>
+<body>
+
+  <table>
+    <!-- إضافة Caption للجدول يحتوي على جملة Members Data -->
+    <caption>Members Data</caption>
+    
+    <thead>
+      <tr>
+        <th>Group</th>
+        <th>Avatar</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Character</th>
+        <th>Profile</th>
+      </tr>
+    </thead>
+    
+    <tbody>
+      <!-- الصف الأول: يحتوي على كلمة Ninja المدمجة لصفين برأسياً -->
+      <tr>
+        <td rowspan="2">Ninja</td>
+        <td><img src="https://placeholder.com" alt="Red"></td>
+        <td>Osama<br>Mohamed</td>
+        <!-- الشخص الأول لديه أكثر من Email وبينهما خط فاصل -->
+        <td>o1@nn.sa<hr>o2@nn.sa</td>
+        <td>&copy;</td>
+        <!-- الرابط يفتح في صفحة جديدة باستخدام target="_blank" -->
+        <td><img src="https://placehold.co" alt="Red Square"></td>
+      </tr>
+
+      <!-- الصف الثاني: تابع لمجموعة Ninja (تم حذف خلية المجموعة الأولى) -->
+      <tr>
+        <td><img src="https://placeholder.com" alt="Blue"></td>
+        <td>Shady<br>Nabil</td>
+        <td>s@nn.sa</td>
+        <td>&trade;</td>
+        <td><a href="#" target="_blank">Profile</a></td>
+      </tr>
+
+      <!-- الصف الثالث: مجموعة Monsters الجديدة -->
+      <tr>
+        <td>Monsters</td>
+<td><img src="https://placehold.co" alt="Blue Square"></td>
+        <td>Mohamed<br>Ibrahim</td>
+        <td>m@nn.sa</td>
+        <td>&reg;</td>
+        <td><a href="#" target="_blank">Profile</a></td>
+      </tr>
+    </tbody>
+    
+    <tfoot>
+      <!-- الصف الأخير: دمج أفقي لـ 5 خلايا للـ Total -->
+      <tr>
+        <td colspan="5">Total Members</td>
+        <td>3</td>
+      </tr>
+    </tfoot>
+  </table>
+
+</body>
+</html>

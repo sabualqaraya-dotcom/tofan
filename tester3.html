@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Table Example</title>    
+    </head>
+    <body>
+<table border="1" cellpadding="20" cellspacing="0" align="center">
+  <!-- عنوان الجدول العلوي -->
+  <caption><h3>Table Caption</h3></caption>
+  
+  <thead>
+    <tr>
+      <th><h2>Date</h2></th>
+      <th><h2>Name</h2></th>
+      <th><h2>Points</h2></th>
+    </tr>
+  </thead>
+  
+  <tbody>
+    <!-- الصف الأول: يحتوي على كلمة Month المدمجة رأسيًا لـ 4 صفوف -->
+    <tr>
+      <td rowspan="4" align="center"><h3>Month</h3></td>
+      <td><h3>Osama Mohamed</h3></td>
+      <td align="center"><h3>100</h3></td>
+    </tr>
+    
+    <!-- الصف الثاني: تم حذف الخلية الأولى لأن خلية Month حجزت مكانها -->
+    <tr>
+      <td><h3>Sayed Mohamed</h3></td>
+      <td align="center"><h3>100</h3></td>
+    </tr>
+    
+    <!-- الصف الثالث -->
+    <tr>
+      <td><h3>Ahmed Mohamed</h3></td>
+      <td align="center"><h3>100</h3></td>
+    </tr>
+    
+    <!-- الصف الرابع -->
+    <tr>
+      <td><h3>Eman Mohamed</h3></td>
+      <td align="center"><h3>100</h3></td>
+    </tr>
+  </tbody>
+</table>
+    </body>
+</html>
